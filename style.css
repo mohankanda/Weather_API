@@ -1,0 +1,52 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: darkolivegreen;
+    color: white;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: blanchedalmond;
+}
+li{
+    list-style: none;
+    
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px;
+}
+a{
+    margin: 20px;
+    text-decoration: none;
+    color: white;
+}
+.div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto;
+    background-color: darkorange;
+    padding: 30px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+button{
+    margin: 30px;
+    background-color: deeppink;
+    cursor: pointer;
+    padding: 5px;
+    color: white;
+    border-radius: 10px;
+}
+input{
+    padding: 5px ;
+    border-radius: 10px;
+
+
+}
